@@ -42,7 +42,6 @@ An **Attention-Mamba Gated Fusion (AMGF)** module further performs four-layer al
 The manuscript is currently under review. We will release the following resources upon paper acceptance:
 
 - [ ] Training and inference code for GVL-FF and AMGF
-- [ ] Pre-trained fusion model checkpoints
 - [ ] Dataset split lists and expert-verified symptom description metadata
 
 ## Citation
