@@ -1,6 +1,3 @@
-# GVL-FF
-GVL-FF: Fusing Features from Generative Vision–Language Models for Wheat Disease and Pest Diagnosis.
-
 <div align="center">
 
 # GVL-FF: Fusing Generative Vision-Language Model Features for Wheat Pest and Disease Diagnosis
